@@ -37,7 +37,7 @@ A smart locker system with a FastAPI gateway, a connected locker node, a simulat
 **Automation & Systems Integration Intern** · May–July 2026
 
 - **Hub opening workflow automation.** Built a platform to coordinate tasks, schedules, and dependencies. Implemented role-based access control (RBAC), template-driven workflows, automated notifications, and activity tracking. Integrated internal systems and automated data synchronization.
-- **AI-powered customer support root cause analysis.** Built an analytics pipeline and interactive dashboard for an internal hackathon. Used LLM-based summarization, information extraction, text embeddings, and DBSCAN clustering to surface recurring issues and potential root causes.
+- **AI-powered customer support root cause analysis.** Built an analytics pipeline and interactive dashboard for an internal hackathon. Used LLM-based summarization, information extraction, text embeddings, and HDBSCAN clustering to surface recurring issues and potential root causes.
 
 ### Landometer Co., Ltd.
 
