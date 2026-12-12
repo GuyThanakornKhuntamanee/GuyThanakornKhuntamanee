@@ -2,13 +2,17 @@
 
 **Computer Engineering and Digital Technology student at Chulalongkorn University**
 
-I build software and data systems for operational workflows, geospatial analysis, and applied AI. I'm open to internships in software engineering, data, AI, solution architecture, and technical project management.
+I build AI-powered solutions, data pipelines, and software systems for real-world applications. I'm open to internships in AI engineering, data engineering, software engineering, solution architecture, and technical project management.
 
 [Selected projects](#selected-projects) · [Experience](#professional-experience) · [Research](#research) · [Capstone](#capstone) · [Technical skills](#technical-skills)
 
 ## About Me
 
-I'm interested in how software engineering and full-stack development connect with data engineering, data science, analytics, and AI. My internships took me from workflow automation and systems integration to building geospatial platforms. Through research and my capstone, I've explored how to make AI answers traceable to their sources and how to evaluate privacy controls. I'm also interested in solution architecture and technical project management, especially how teams coordinate work across systems and translate operational needs into technical decisions.
+I'm interested in AI engineering, data engineering, machine learning, and software engineering, particularly how these disciplines connect to build reliable and scalable systems.
+
+My internship experience spans workflow automation, systems integration, automated data pipelines, and geospatial data platforms. Through research and my capstone, I've worked on retrieval-augmented generation (RAG), explainable AI (XAI), AI model evaluation, and privacy-aware AI systems.
+
+I'm also interested in solution architecture and technical project management, especially translating real-world requirements into technical solutions and coordinating development across systems and teams.
 
 ## Selected Projects
 
@@ -76,13 +80,13 @@ Bachelor of Engineering in Computer Engineering and Digital Technology (CEDT)
 
 | Area | Tools and methods |
 | --- | --- |
-| Programming languages | Python, JavaScript, TypeScript, SQL, Kotlin |
-| Software engineering | Full-stack development, RESTful APIs, system architecture, systems integration, workflow automation |
-| Frameworks and libraries | React, Next.js, FastAPI, Django, Express.js, Spring Boot, Tailwind CSS |
-| Data engineering and analytics | ETL, workflow orchestration, data streaming, distributed processing, web scraping, data visualization, geospatial data processing, Apache Airflow, Apache Kafka, Apache Spark, pandas |
+| Programming languages | Python, SQL, JavaScript, TypeScript, Kotlin |
+| AI engineering and generative AI | NLP, LLMs, RAG, XAI, information extraction, text embeddings, hybrid retrieval, reranking, model fine-tuning |
 | Machine learning | Regression, classification, clustering, model training and evaluation, scikit-learn |
-| NLP and generative AI | NLP, LLMs, RAG, XAI, information extraction, text embeddings, hybrid retrieval, reranking, model fine-tuning |
+| Data engineering | ETL, workflow orchestration, data streaming, distributed processing, web scraping, geospatial data processing, Apache Airflow, Apache Kafka, Apache Spark, pandas, data visualization |
+| Software engineering | System architecture, systems integration, RESTful APIs, workflow automation, full-stack development |
 | Databases | PostgreSQL, PostGIS, pgvector, MongoDB, MySQL, SQLite, Firebase |
+| Frameworks and libraries | FastAPI, Django, Express.js, Spring Boot, React, Next.js, Tailwind CSS |
 | Development tools | Docker, Git, GitHub, Postman |
 
 ## Professional Qualifications
